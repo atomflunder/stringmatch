@@ -2,6 +2,10 @@
 
 This is a broad overview of the changes that have been made over the lifespan of this library.
 
+# v0.14.9 - 2026-12-23
+
+- Add support for Python 3.15
+
 # v0.14.8 - 2026-02-19
 
 - Dropped support for Python 3.9
@@ -279,4 +283,3 @@ This is a broad overview of the changes that have been made over the lifespan of
 - Added basic ratio, string manipulation and matching functions
 - Added tests for those
 - Added some custom exceptions
-
